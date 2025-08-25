@@ -30,3 +30,14 @@ h5parm of calibrator with and without pre-correction
 - (Cristina) checking clock-TEC separation script and compare results to TEC fitting scripts by Jort.
 
 ### LBA long baseline model 3C196
+
+### Plan for Today
+
+## Mid Week Progress 27-08
+### Plan for the rest of the week
+
+## Standup Thursday 28-08
+### Plan for Today
+
+## Standup Friday 29-08
+### Plan for Today
