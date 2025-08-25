@@ -23,3 +23,10 @@ h5parm of calibrator with and without pre-correction
 - flux density check
 - merge solutions
 - run wide-field imaging
+
+## Standup Tuesday 26-08
+### Ionosphere GNSS Pre-Corrections 
+- Ionosphere and GNSS pre-corrections now a usable setting in LiLF (LBAdevel). Usable for calibrator. calibrator solutions are also applied to target field (for now).
+- (Cristina) checking clock-TEC separation script and compare results to TEC fitting scripts by Jort.
+
+### LBA long baseline model 3C196
