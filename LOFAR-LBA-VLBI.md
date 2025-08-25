@@ -3,8 +3,8 @@ Participants: Maaijke, Jort, Henrik, André, (Cristina, Christian)
 
 ## Infield calibraton (Jort, André, Henrik)
 ### 3C sources
-- Jort
-- André 3C61.1
+- Jort: 3C34, 3C388
+- André: 3C61.1
 ### Regular sources
 - 4C65.1
 <img width="9307" height="1627" alt="image" src="https://github.com/user-attachments/assets/c82b6eca-c453-48c8-8468-c42bec97f06d" />
