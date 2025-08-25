@@ -1,4 +1,5 @@
-# Busy week August 2025
+# Busy week August 2025 
+Participants: Maaijke, Jort, Henrik (,André)
 
 ## 3C self-calibraton
 
