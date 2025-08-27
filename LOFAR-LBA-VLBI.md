@@ -43,6 +43,12 @@ Small fixes:
 
 
 ## Mid Week Progress 27-08
+#### Ionosphere GNSS pre-correction
+#### A225 Wide-field imaging
+- Wide-field
+- Working on (hopefully) last final two facets
+- Merged DD-solutions (primary dd-cals, secondary dd-cals, unity sols for infield cal direction)
+- Started test widefield imaging with 9 facets
 ### Plan for the rest of the week
 
 ## Standup Thursday 28-08
