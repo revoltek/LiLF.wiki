@@ -51,12 +51,20 @@ Small fixes:
 
 
 #### A225 Wide-field imaging
-- Wide-field
+- Infield cals 15'' vs 1'' flux density (decorrelation at lowest freq?)
+<img width="599" height="432" alt="image" src="https://github.com/user-attachments/assets/d19046d5-18e5-4bc3-9f14-ec64f23deec3" />
+
+- DD-cal 15'' vs 1'' flux density (large discrepancies are mostly beyond 1deg, could be smearing)
+<img width="564" height="435" alt="image" src="https://github.com/user-attachments/assets/a550e2af-e780-459c-822a-985d922518b9" />
+
+- 2.5" LBA-HBA SI-map (preliminary)
+<img width="1770" height="1906" alt="image" src="https://github.com/user-attachments/assets/ab129269-47a3-420f-bdb7-6c469e05a6ab" />
 - Working on (hopefully) last final two facets
 - Merged DD-solutions (primary dd-cals, secondary dd-cals, unity sols for infield cal direction)
-- Started test widefield imaging with 9 facets
-### Plan for the rest of the week
+- Meanwhile started test widefield imaging with 9 facets
 
+### Plan for the rest of the week
+A2255: start final wide-field imaging
 ## Standup Thursday 28-08
 ### Plan for Today
 
