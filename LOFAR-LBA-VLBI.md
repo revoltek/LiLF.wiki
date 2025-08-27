@@ -44,6 +44,11 @@ Small fixes:
 
 ## Mid Week Progress 27-08
 #### Ionosphere GNSS pre-correction
+<img width="1258" height="246" alt="Screenshot 2025-08-27 at 13 15 27" src="https://github.com/user-attachments/assets/ca8dbd40-c27f-4bb5-a970-922a483bd731" />
+<img width="1319" height="331" alt="Screenshot 2025-08-27 at 13 15 36" src="https://github.com/user-attachments/assets/2de54c59-831e-4f78-8f4c-93e54741fe2f" />
+<img width="1135" height="279" alt="Screenshot 2025-08-27 at 13 15 46" src="https://github.com/user-attachments/assets/a74a0eec-3c7d-4186-970f-e4543e8149df" />
+
+
 #### A225 Wide-field imaging
 - Wide-field
 - Working on (hopefully) last final two facets
