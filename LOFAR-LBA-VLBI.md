@@ -48,7 +48,7 @@ Small fixes:
 <img width="1319" height="331" alt="Screenshot 2025-08-27 at 13 15 36" src="https://github.com/user-attachments/assets/170dfa91-9d3b-4c9b-bd0b-812d8c7f66c8" />
 <img width="1135" height="279" alt="Screenshot 2025-08-27 at 13 15 46" src="https://github.com/user-attachments/assets/8b7e5062-a2e6-42d1-94cb-f26ab262f787" />
 
-
+3C196 new calibrator model - running but slow
 
 #### A225 Wide-field imaging
 - Infield cals 15'' vs 1'' flux density (decorrelation at lowest freq?)
