@@ -66,6 +66,17 @@ Small fixes:
 ### Plan for the rest of the week
 A2255: start final wide-field imaging
 ## Standup Thursday 28-08
+#### A2255 wide-field imaging (Henrik)
+trying to fix bug: An exception occurred, writing back will be skipped. Cleaning up...
++ + + + + + + + + + + + + + + + + + +   
++ An exception occured:
++ >>> Polarization 1 requested from H5Parm, but only 1 polarizations are in there.
++ + + + + + + + + + + + + + + + + + +  
+#### More NenuFAR + GNSS pre-correction tests - mixed results (infield cal)
+<img width="9307" height="1631" alt="image" src="https://github.com/user-attachments/assets/b70d4670-a419-474a-ae90-9dbe98a3c282" />
+
+#### Jort/Chrisitan - power outage in Bologna :(
+
 ### Plan for Today
 
 ## Standup Friday 29-08
