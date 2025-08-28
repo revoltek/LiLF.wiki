@@ -73,7 +73,7 @@ trying to fix bug: An exception occurred, writing back will be skipped. Cleaning
 + >>> Polarization 1 requested from H5Parm, but only 1 polarizations are in there.
 + + + + + + + + + + + + + + + + + + +  
 #### More NenuFAR + GNSS pre-correction tests - mixed results (infield cal)
-<img width="9307" height="1631" alt="image" src="https://github.com/user-attachments/assets/b70d4670-a419-474a-ae90-9dbe98a3c282" />
+<img width="1432" height="248" alt="image" src="https://github.com/user-attachments/assets/92a377be-2fc4-40ff-afd1-4e00db0060f1" />
 
 #### Jort/Chrisitan - power outage in Bologna :(
 
