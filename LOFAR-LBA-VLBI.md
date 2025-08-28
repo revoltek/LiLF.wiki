@@ -68,10 +68,10 @@ A2255: start final wide-field imaging
 ## Standup Thursday 28-08
 #### A2255 wide-field imaging (Henrik)
 trying to fix bug: An exception occurred, writing back will be skipped. Cleaning up...
-+ + + + + + + + + + + + + + + + + + +   
-+ An exception occured:
-+ >>> Polarization 1 requested from H5Parm, but only 1 polarizations are in there.
-+ + + + + + + + + + + + + + + + + + +  
+ 
+An exception occured:
+>>> Polarization 1 requested from H5Parm, but only 1 polarizations are in there.
+  
 #### More NenuFAR + GNSS pre-correction tests - mixed results (infield cal)
 <img width="1432" height="248" alt="image" src="https://github.com/user-attachments/assets/92a377be-2fc4-40ff-afd1-4e00db0060f1" />
 
