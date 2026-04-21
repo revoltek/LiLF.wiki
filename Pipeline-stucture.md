@@ -22,16 +22,17 @@ A LiLF pipeline is composed by a series of steps. Each step has an input and an 
 
 # Parset example
 
+```
 steps = [cal, timeplit1, timesplit2, combine, ddparallel, ddserial, quality, extract, facetselfcal]
 flags = 
-keep_is = 
+keep_is =
 min_freq = 30e6
 max_freq = 70e6
 filmissingedges = 
 
 [download]
-project = 
-obsid = 
+project =
+obsid =
 output = download/
 
 [setup]
@@ -55,7 +56,8 @@ type = combine
 input = ts_*_{coord}
 output = combined_{coord}
 remove_flagged = True
+```
 
 ### Glossary
-Pipeline: is the set of steps that can be arranged by the user
-Step: is una isolated step of the pipeline with a defined input/output
+* Pipeline: is the set of steps that can be arranged by the user
+* Step: is una isolated step of the pipeline with a defined input/output
