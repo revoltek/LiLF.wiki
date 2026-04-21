@@ -66,18 +66,22 @@ beam =
 output = download/tgt2
 
 [setup1]
+type = setup
 input = download/cal1
 output = download/cal1_setup
 
 [setup2]
+type = setup
 input = download/tgt1
 output = download/tgt1_setup
 
 [setup3]
+type = setup
 input = download/cal2
 output = download/cal2_setup
 
 [setup4]
+type = setup
 input = download/tgt2
 output = download/tgt2_setup
 
