@@ -23,39 +23,95 @@ A LiLF pipeline is composed by a series of steps. Each step has an input and an 
 # Parset example
 
 ```
-steps = [cal, timeplit1, timesplit2, combine, ddparallel, ddserial, quality, extract, facetselfcal]
+steps = [[dl1, dl2, dl3, dl4], [setup1, ..], [setup1, setup2, setup3, setup4], [cal1, cal2], [timeplit1, timesplit2], combine, ddparallel, ddserial, quality, extract, facetselfcal]
 flags = 
 keep_is =
 min_freq = 30e6
 max_freq = 70e6
-filmissingedges = 
+fill_missing_edges = 
 
-[download]
+[dl1]
+type = download
 project =
 obsid =
-output = download/
+beam =
+output = download/cal1
 
-[setup]
-input = download/
-output_tgt = base_tgt_{id}
-output_cal = base_cal_{id}
+[dl2]
+type = download
+project =
+obsid =
+beam =
+output = download/tgt1
 
-[cal]
+[dl3]
+type = download
+project =
+obsid =
+beam =
+output = download/cal2
+
+[dl4]
+type = download
+project =
+obsid =
+beam =
+output = download/tgt2
+
+[setup1]
+input = download/cal1
+output = download/cal1_setup
+
+[setup2]
+input = download/tgt1
+output = download/tgt1_setup
+
+[setup3]
+input = download/cal2
+output = download/cal2_setup
+
+[setup4]
+input = download/tgt2
+output = download/tgt2_setup
+
+[cal1]
 type = calibrator
-input = base_cal_{id}
-output = calh5_{id}
+input = download/cal1_setup
+output = cal1_h5
 
-[timesplit]
+[cal2]
+type = calibrator
+input = download/cal2_setup
+output = cal2_h5
+
+[timesplit1]
 type = timesplit
-input_h5 = calh5_{id}
-input_mss = base_tgt_{id}
-output = ts_{id}_{coord}
+input_h5 = cal1_calh5
+input_mss = download/tgt1_setup
+output = ts1
+
+[timesplit2]
+type = timesplit
+input_h5 = cal2_calh5
+input_mss = download/tgt2_setup
+output = ts1
 
 [combine]
 type = combine
-input = ts_*_{coord}
-output = combined_{coord}
+input = [ts1, ts2]
+output = combined
 remove_flagged = True
+
+[ddparallel]
+type = ddparallel
+input = combined
+output = combined_ddp
+
+[ddserial]
+type = ddserial
+input = combined_ddp
+output = combined_dds
+
 ```
 
 ### Glossary
