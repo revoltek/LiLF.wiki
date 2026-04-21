@@ -4,23 +4,29 @@ A LiLF pipeline is composed by a series of steps. Each step has an input and an 
 
 # Available steps
 
-## cal
+### download
 
-## timesplit
+### setup
 
-## combine
+### cal
 
-## ddparallel
+### timesplit
 
-## ddserial
+### combine
 
-## quality
+### ddparallel
 
-## extract
+### ddserial
 
-## facetselfcal
+### quality
+
+### extract
+
+### facetselfcal
 
 # Parset example
+
+Here we download 2 calibrator and the relative 2 targets, prepare them (`setup`), run the `calibrator` steps on the calibrators then the `timesplits` on the target observations and `combine` them before doing the `ddparallel` and `ddserial` steps. Finally one can optionally run a `quality` control, an `extract`ion and a `facetselfcal`.
 
 ```
 steps = [[dl1, dl2, dl3, dl4], [setup1, setup2, setup3, setup4], [cal1, cal2], 
