@@ -23,7 +23,8 @@ A LiLF pipeline is composed by a series of steps. Each step has an input and an 
 # Parset example
 
 ```
-steps = [[dl1, dl2, dl3, dl4], [setup1, ..], [setup1, setup2, setup3, setup4], [cal1, cal2], [timeplit1, timesplit2], combine, ddparallel, ddserial, quality, extract, facetselfcal]
+steps = [[dl1, dl2, dl3, dl4], [setup1, setup2, setup3, setup4], [cal1, cal2], 
+[timeplit1, timesplit2], combine, ddparallel, ddserial, quality, extract, facetselfcal]
 flags = 
 keep_is =
 min_freq = 30e6
