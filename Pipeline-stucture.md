@@ -30,7 +30,7 @@ Here we download 2 calibrator and the relative 2 targets, prepare them (`setup`)
 
 ```
 steps = [[dl1, dl2, dl3, dl4], [setup1, setup2, setup3, setup4], [cal1, cal2], 
-[timeplit1, timesplit2], combine, ddparallel, ddserial, quality, extract, facetselfcal]
+[timeplit1, timesplit2], combine, ddparallel, ddserial, quality, [extract1, extract2], [facetselfcal1, facetselfcal2]]
 flags = 
 keep_is =
 min_freq = 30e6
@@ -118,6 +118,31 @@ output = combined_ddp
 type = ddserial
 input = combined_ddp
 output = combined_dds
+
+[quality]
+type = quality
+input = combined_dds
+output = qualitydata
+
+[extract1]
+type = extract
+input = combined_dds
+output = extract1
+
+[extract2]
+type = extract
+input = combined_dds
+output = extract2
+
+[facetselfcal1]
+type = facetselfcal
+input = extract1
+output = extract1_self
+
+[facetselfcal2]
+type = facetselfcal
+input = extract2
+output = extract2_self
 
 ```
 
