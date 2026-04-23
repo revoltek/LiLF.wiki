@@ -5,19 +5,19 @@ A LiLF pipeline is composed by a series of steps. Each step has an input and an 
 # Available steps
 
 ### download
-
+```
 output: a directory containing MSs of a single beam of a single obs in the format code_-_SBxxx.MS
-
+```
 ### setup
-
+```
 input: a directory containing MSs of a single beam of a single obs in the format code_-_SBxxx.MS
 output: a directory containing MSs, possibly a data-bkp directory with untouched MSs
-
+```
 ### cal
-
+```
 input: setup output
 output:
-
+```
 ### timesplit
 
 ### combine
