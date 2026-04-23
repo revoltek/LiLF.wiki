@@ -16,7 +16,7 @@ output: a directory containing MSs, possibly a data-bkp directory with untouched
 ### cal
 ```
 input: setup output
-output:
+output: a directory with the calibrator h5parms
 ```
 ### timesplit
 
